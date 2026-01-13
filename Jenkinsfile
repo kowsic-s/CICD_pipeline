@@ -5,8 +5,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/kowsic-s/CICD_pipeline.git'
+                echo 'Cloning repository...'
             }
         }
 
